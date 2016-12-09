@@ -80,7 +80,7 @@ k2hftfuse /mnt/k2hfs fuse allow_other,nodev,nosuid,_netdev,dbglevel=err,conf=/et
 $ mount /mnt/k2hfs
  ```
 
-If you start K2HFTUFUSE in the background, use the umount command or fusermount to exit as follows.
+If you start K2HFTFUSE in the background, use the umount command or fusermount to exit as follows.
  ```
 $ umount /mnt/k2hfs
  ```
@@ -90,7 +90,7 @@ $ fusermount -d /mnt/k2hfs
  ```
 
 ### K2HFTFUSE Environemnts
-The K2HFTUFUSE program can load the following environment variables.
+The K2HFTFUSE program can load the following environment variables.
 - K2HFTCONFFILE  
 as same as conf option.
 - K2HFTJSONCONF  

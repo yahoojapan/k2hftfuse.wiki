@@ -89,7 +89,7 @@ $ fusermount -d /mnt/k2hfs
  ```
 
 ### 環境変数
-K2HFTUFUSEプログラムは、コンフィグレーションの指定を環境変数から行うこともできます。
+K2HFTFUSEプログラムは、コンフィグレーションの指定を環境変数から行うこともできます。
 これにより、JSON文字列を指定する（-o jsonオプション）ときなどコマンドラインを少なくもできます。
 - K2HFTCONFFILE  
 -o confオプションと同じで、コンフィグレーションファイルを指定します。
@@ -130,7 +130,7 @@ K2HFTFUSESVRの詳細なオプションをJSON形式の文字列として指定�
 K2HFTFUSESVRのデバッグメッセージの出力レベルを指定します。出力レベルは、silent、err(error)、wan(warning)、msg(message)を指定できます。
 
 ### 環境変数
-K2HFTUFUSESVRプログラムは、K2HFTFUSEと同様にコンフィグレーションの指定を環境変数から行うこともできます。
+K2HFTFUSESVRプログラムは、K2HFTFUSEと同様にコンフィグレーションの指定を環境変数から行うこともできます。
 - K2HFTSVRCONFFILE  
 confオプションと同じで、コンフィグレーションファイルを指定します。
 - K2HFTSVRJSONCONF  

@@ -20,7 +20,7 @@ K2HFTFUSE was developed to transfer data that is as simple as fluentd and fast a
 K2HFTFUSE is based on libfuse(FUSE) and using a library/system of our product, it became a system with high performance, availability and scalability.
 
 ## Overview
-The figure below shows data(files and messages) transfer using K2HFTUFUSE.
+The figure below shows data(files and messages) transfer using K2HFTFUSE.
 
 ![Overview](https://github.com/yahoojapan/k2hftfuse/wiki/images/k2hftfuse_overview.png)
 
