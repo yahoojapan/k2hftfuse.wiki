@@ -5,11 +5,11 @@ K2HFTFUSE、およびK2HFTFUSESVRをビルドする方法を説明します。
  - Debian / Ubuntu
  ```
 aptitude update
-aptitude install git autoconf autotools-dev gcc g++ make gdb dh-make fakeroot dpkg-dev devscripts libtool pkg-config libssl-dev libyaml-dev
+aptitude install git autoconf autotools-dev gcc g++ make gdb dh-make fakeroot dpkg-dev devscripts libtool pkg-config libssl-dev libyaml-dev libfuse-dev
  ```
  - Fedora / CentOS
  ```
-yum install git autoconf automake gcc libstdc++-devel gcc-c++ make libtool openssl-devel libyaml-devel
+yum install git autoconf automake gcc libstdc++-devel gcc-c++ make libtool openssl-devel libyaml-devel fuse fuse-devel
  ```
 
 1. clone
