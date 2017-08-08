@@ -15,6 +15,7 @@ $ sudo yum install git autoconf automake gcc libstdc++-devel gcc-c++ make libtoo
 1. clone
  ```
 $ git clone git@github.com:yahoojapan/k2hftfuse.git
+$ cd k2hftfuse
 $ git submodule update --init --recursive
 $ git clone --recursive git://github.com/yahoojapan/fullock
 $ git clone --recursive git://github.com/yahoojapan/k2hash
