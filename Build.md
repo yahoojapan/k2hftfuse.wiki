@@ -18,7 +18,7 @@ $ sudo yum install git autoconf automake gcc libstdc++-devel gcc-c++ make libtoo
 1. Clone source codes from Github
 
  ```
-$ git clone git@github.com:yahoojapan/chmpx.gif
+$ git clone git@github.com:yahoojapan/k2hftfuse.git
 $ git submodule update --init --recursive
 $ git clone --recursive git://github.com/yahoojapan/fullock
 $ git clone --recursive git://github.com/yahoojapan/k2hash
