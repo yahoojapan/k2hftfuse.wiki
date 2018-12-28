@@ -1,5 +1,2 @@
 1. [[Home]] ([概要](Home_jpn))
-1. [[Details]] ([詳細](Details_jpn))
-1. [[Usage]] ([使い方](Usage_jpn))
-1. [[Build]] ([ビルド](Build_jpn))
 1. [Performance](./K2HFTFUSE_PERFORMANCE_ENG) ([パフォーマンス](./K2HFTFUSE_PERFORMANCE_JPN))
